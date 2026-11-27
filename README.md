@@ -114,12 +114,14 @@ The backbone of my C education, covering every major building block of the langu
 
 ## Education
 
-AI-powered self-trainning and development
-Some Curriculum grounded in Low and High Level Languages with Augmented Capabilities.
-IT/Networks
-OS Admin
-Mobile 
-Home Labs
+**Self-directed, AI-assisted training**: hands-on learning through projects and a production-style home lab.
+
+- **Programming:** low-level (C, shell) and high-level languages (JavaScript, Python)
+- **IT & networking:** routing, NAT, firewalls (OPNsense, Proxmox firewall), VPN (headscale)
+- **System administration:** Linux, Proxmox virtualization, LXC and Docker containers
+- **Security:** hardening against CIS benchmarks, incident investigation, web app testing (OWASP Juice Shop)
+- **Mobile:** fundamentals
+
 ---
 
 ## Contact
