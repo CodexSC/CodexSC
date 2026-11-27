@@ -114,13 +114,12 @@ The backbone of my C education, covering every major building block of the langu
 
 ## Education
 
-**Self-directed, AI-assisted training**: hands-on learning through projects and a production-style home lab.
-
-- **Programming:** low-level (C, shell) and high-level languages (JavaScript, Python)
-- **IT & networking:** routing, NAT, firewalls (OPNsense, Proxmox firewall), VPN (headscale)
-- **System administration:** Linux, Proxmox virtualization, LXC and Docker containers
-- **Security:** hardening against CIS benchmarks, incident investigation, web app testing (OWASP Juice Shop)
-- **Mobile:** fundamentals
+- Some curriculum grounded in low and high level languages
+- AI-powered self-training and development
+- IT / Networks
+- OS Admin
+- Mobile
+- Home Labs
 
 ---
 
@@ -130,4 +129,4 @@ The backbone of my C education, covering every major building block of the langu
 
 ---
 
-<sub>*"The Unix philosophy: Do one thing and do it well."* — Ken Thompson</sub>
+<sub>*"Write programs to work together."* (Doug McIlroy)</sub>
