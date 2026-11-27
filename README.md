@@ -114,9 +114,12 @@ The backbone of my C education, covering every major building block of the langu
 
 ## Education
 
-**Holberton School** — Full-Stack Software Engineering  
-Curriculum grounded in Low and High Level Languages with Augmented Capabilities.
-
+AI-powered self-trainning and development
+Some Curriculum grounded in Low and High Level Languages with Augmented Capabilities.
+IT/Networks
+OS Admin
+Mobile 
+Home Labs
 ---
 
 ## Contact
